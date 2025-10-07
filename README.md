@@ -17,7 +17,7 @@ Esse é um projeto pessoal e puramente demonstrativo, elaborado apenas como item
 
 ### 🔨 **FUNCIONALIDADE**
 
-Sua funcionalidade é prática e autoexplicativa. 
+Sua funcionalidade é prática e intuitiva. 
 
 * O usuário deve clicar sobre os pontos que indicam a quantidade referente a cada status do pokémon a ser avaliado.
 * Após isso, basta clicar no botão GO! e o resultado aparecerá no campo abaixo.

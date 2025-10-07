@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/img/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>INDIVIDUAL VALUE CALCULATOR</title>
+</head>
+<body>
+    <main>
+            <img src="/img/logo.png" alt="logo do site">
+            
+            <div id="container">
+                <label>ATTACK:</label>
+                <div class="iv-bar" data-stat="attack"></div>
+                <div class="value-display" id="attack-value">0</div>
+            </div>
+        
+            <div id="container">
+                <label>DEFENSE:</label> 
+                <div class="iv-bar" data-stat="defense"></div>
+                <div class="value-display" id="defense-value">0</div>
+            </div>
+
+            <div id="container">
+                <label>HEALTH:</label>
+                <div class="iv-bar" data-stat="health"></div>
+                <div class="value-display" id="health-value">0</div>
+            </div>
+
+            <p id="resultado"></p>
+
+            <div id="align-buttons">
+                <button onclick="calculoDeIv()" >GO!</button>
+                <button id="botao-restart" onclick="reiniciar()" disabled>↻</button>
+            </div>
+    </main>
+
+    <footer >
+        Desenvolvido por Vinny Sts.
+        <div id="config-div-footer">
+            Este projeto é apenas para fins educacionais e de portfólio.
+            Pokémon é uma marca registrada da Nintendo, Game Freak e The Pokémon Company.
+        </div>
+    </footer>
+
+    <script src="/js/script.js" defer></script>
+</body>
+</html>
